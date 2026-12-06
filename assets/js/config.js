@@ -18,6 +18,10 @@ window.PHC_CONFIG = {
   // Shown on the Contact page and in form error messages. Leave "" to hide it.
   contactEmail: "",
 
+  // Backup address shown under both forms ("Form not sending? Email ...").
+  // Covers outages of the form service. Leave "" to hide the note.
+  fallbackEmail: "hugochristie06@gmail.com",
+
   linkedin: "https://www.linkedin.com/company/prune-hill-capital",
 
   // Recruitment status shown on the Programme page and home page banner.

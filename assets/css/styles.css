@@ -474,6 +474,8 @@ input[type="file"]::file-selector-button {
 input[type="file"]:hover::file-selector-button { background: var(--brand-2); }
 .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .check { display: grid; grid-template-columns: 18px 1fr; gap: 10px; align-items: start; font-size: .92rem; color: var(--ink-2); }
+.form-fallback { margin: 0; font-size: .85rem; color: var(--muted); }
+.form-fallback a { color: inherit; text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
 .form-status { padding: 14px 16px; border-radius: 10px; font-size: .95rem; }
 .form-status.ok { background: var(--ok-soft); color: var(--ok); }
 .form-status.info { background: var(--warn-soft); color: var(--warn); }

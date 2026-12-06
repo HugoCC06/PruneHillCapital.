@@ -321,6 +321,22 @@
     var endpoint = kind === "apply" ? CFG.applicationFormEndpoint : CFG.contactFormEndpoint;
     var status = form.querySelector(".form-status");
 
+    // Backup route if the form service is down.
+    if (CFG.fallbackEmail && !form.querySelector(".form-fallback")) {
+      var subj = kind === "apply" ? "Prune Hill application" : "Prune Hill enquiry";
+      var what = kind === "apply" ? "your CV, full name and the role you're applying for" : "your message";
+      var note = document.createElement("p");
+      note.className = "form-fallback";
+      note.appendChild(document.createTextNode("Form not sending? Email " + what + " to "));
+      var link = document.createElement("a");
+      link.href = "mailto:" + CFG.fallbackEmail + "?subject=" + encodeURIComponent(subj);
+      link.textContent = CFG.fallbackEmail;
+      note.appendChild(link);
+      note.appendChild(document.createTextNode("."));
+      var submitBtn = form.querySelector("button[type='submit']");
+      if (submitBtn) submitBtn.insertAdjacentElement("afterend", note); else form.appendChild(note);
+    }
+
     form.querySelectorAll(".field").forEach(function (field) {
       var input = field.querySelector("input, select, textarea");
       if (!input) return;
