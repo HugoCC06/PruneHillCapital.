@@ -13,6 +13,12 @@ window.PHC_CONFIG = {
   // A Formspree endpoint ("https://formspree.io/f/...") also works here.
   // Leave as "" and the forms still validate but say submission isn't connected.
   contactFormEndpoint: "https://formsubmit.co/hugochristie06@gmail.com",
+  // Applications go through a Google Form owned by prunehillcapital@gmail.com.
+  // applicationRoleField is the form's "Which role" question; Apply buttons
+  // open the form with that role already selected.
+  applicationFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLScwSdBQ-_MwFauVUqar-oQ3vFHQCaFSNbz4vFpr01_-vCrwpA/viewform",
+  applicationRoleField: "entry.1724539578",
+
   applicationFormEndpoint: "https://formsubmit.co/hugochristie06@gmail.com",
 
   // Shown on the Contact page and in form error messages. Leave "" to hide it.

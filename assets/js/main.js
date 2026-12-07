@@ -432,10 +432,21 @@
   update();
 })();
 
-/* Pre-select a role in the application form from "Apply" links */
-document.addEventListener("click", function (e) {
-  var a = e.target.closest && e.target.closest("[data-apply-role]");
-  if (!a) return;
-  var sel = document.getElementById("ap-role");
-  if (sel) sel.value = a.getAttribute("data-apply-role");
-});
+/* Apply buttons open the Google Form with the role pre-selected */
+(function () {
+  var CFG = window.PHC_CONFIG || {};
+  if (!CFG.applicationFormUrl) return;
+  document.querySelectorAll("[data-apply-role]").forEach(function (a) {
+    var url = CFG.applicationFormUrl;
+    var role = a.getAttribute("data-apply-role");
+    if (role && CFG.applicationRoleField) {
+      url += "?usp=pp_url&" + CFG.applicationRoleField + "=" + encodeURIComponent(role);
+    }
+    a.href = url;
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+  document.querySelectorAll("[data-fallback-email]").forEach(function (a) {
+    if (CFG.fallbackEmail) { a.textContent = CFG.fallbackEmail; a.href = "mailto:" + CFG.fallbackEmail + "?subject=" + encodeURIComponent("Prune Hill application"); }
+  });
+})();

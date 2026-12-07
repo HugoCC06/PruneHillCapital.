@@ -136,7 +136,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261206b">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261207a">
 <script>
   (function () {
     var t = null;
@@ -271,28 +271,15 @@
         <dt>Eligibility</dt><dd>Enrolled RHUL students</dd>
       </dl>
     </div>
-    <form id="apply-form" class="panel form reveal" data-form="apply" novalidate enctype="multipart/form-data">
-      <input type="hidden" name="_subject" value="New Prune Hill application">
-      <div class="form-row">
-        <div class="field"><label for="ap-name">Full name <span class="req">*</span></label><input id="ap-name" name="name" required autocomplete="name"><span class="err">Enter your full name.</span></div>
-        <div class="field"><label for="ap-email">RHUL email <span class="req">*</span></label><input id="ap-email" name="email" type="email" required autocomplete="email" placeholder="name@live.rhul.ac.uk"><span class="help">Please use your Royal Holloway email.</span><span class="err">Enter a valid email address.</span></div>
+    <div id="apply-form" class="panel apply-panel reveal">
+      <h3>Apply through our application form</h3>
+      <p>Applications are handled through a short Google Form. You'll be asked for your name, RHUL email, the role you're applying for, why you want to join, and your CV as a PDF or Word file.</p>
+      <div class="apply-actions">
+        <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScwSdBQ-_MwFauVUqar-oQ3vFHQCaFSNbz4vFpr01_-vCrwpA/viewform" target="_blank" rel="noopener" data-apply-role="Equity Analyst / Portfolio Manager">Apply: Equity Analyst / PM</a>
+        <a class="btn btn-ghost" href="https://docs.google.com/forms/d/e/1FAIpQLScwSdBQ-_MwFauVUqar-oQ3vFHQCaFSNbz4vFpr01_-vCrwpA/viewform" target="_blank" rel="noopener" data-apply-role="Head of Relations">Apply: Head of Relations</a>
       </div>
-      <div class="form-row">
-        <div class="field"><label for="ap-degree">Degree subject <span class="req">*</span></label><input id="ap-degree" name="Degree subject" required placeholder="e.g. Economics"><span class="err">Enter your degree subject.</span></div>
-        <div class="field"><label for="ap-year">Year of study <span class="req">*</span></label>
-          <select id="ap-year" name="Year of study" required><option value="">Select</option><option>First year</option><option>Second year</option><option>Third year</option><option>Fourth year / placement</option><option>Postgraduate</option></select><span class="err">Choose your year of study.</span></div>
-      </div>
-      <div class="field"><label for="ap-role">Role <span class="req">*</span></label>
-        <select id="ap-role" name="Role" required><option value="">Select</option><option>Equity Analyst / Portfolio Manager</option><option>Head of Relations</option></select><span class="err">Choose the role you're applying for.</span></div>
-      <div class="field"><label for="ap-why">Why do you want to join? <span class="req">*</span></label>
-        <textarea id="ap-why" name="Why they want to join" required minlength="40" maxlength="600" placeholder="2-3 sentences"></textarea>
-        <span class="counter">0 / 600</span><span class="err">Tell us a little more (at least 40 characters).</span></div>
-      <div class="field"><label for="ap-cv">CV <span class="req">*</span></label><input id="ap-cv" name="attachment" type="file" required accept=".pdf,.doc,.docx" data-max-mb="5"><span class="help">PDF or Word, under 5MB.</span><span class="err">Attach your CV as a PDF or Word file under 5MB.</span></div>
-      <div class="field"><label class="check"><input type="checkbox" id="ap-consent" name="Data consent" required> I agree to Prune Hill Capital storing my details to process this application.</label><span class="err">Please confirm to continue.</span></div>
-      <div class="hp" aria-hidden="true"><label for="ap-hp">Leave this empty</label><input id="ap-hp" name="_honey" tabindex="-1" autocomplete="off"></div>
-      <button class="btn btn-primary" type="submit">Submit application</button>
-      <div class="form-status" role="status" hidden></div>
-    </form>
+      <p class="apply-note">The form opens in a new tab. Uploading a CV requires signing in to a Google account. Trouble with the form? Email your CV, full name and the role you're applying for to <a data-fallback-email href="mailto:contact@prunehillcapital.com?subject=Prune%20Hill%20application">contact@prunehillcapital.com</a>.</p>
+    </div>
   </div>
 </section>
 </main>
@@ -341,7 +328,7 @@
   </div>
 </footer>
 <button class="back-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
-<script src="assets/js/config.js?v=20261206b"></script>
-<script src="assets/js/main.js?v=20261206b"></script>
+<script src="assets/js/config.js?v=20261207a"></script>
+<script src="assets/js/main.js?v=20261207a"></script>
 </body>
 </html>
